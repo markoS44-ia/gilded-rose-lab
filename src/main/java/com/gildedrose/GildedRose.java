@@ -7,7 +7,7 @@ class GildedRose {
     private static final int BACKSTAGE_TIER_2 = 6;
 
     private static final String AGED_BRIE = "Aged Brie";
-    private static final String SULFURAS = "Sulfuras, Hand of Ragnaros";
+    private static final String LEGENDARY = "Sulfuras, Hand of Ragnaros";
     private static final String BACKSTAGE_PASS = "Backstage passes to a TAFKAL80ETC concert";
     private static final String CONJURED = "Conjured";
 
@@ -21,7 +21,7 @@ class GildedRose {
         for (int i = 0; i < items.length; i++) {
             Item item = items[i];
 
-            if (isSulfuras(item)) {
+            if (isLegendary(item)) {
                 continue;
             }
 
@@ -73,8 +73,8 @@ class GildedRose {
         item.quality = Math.max(0, item.quality - amount);
     }
 
-    private boolean isSulfuras(Item item) {
-        return item.name.equals(SULFURAS);
+    private boolean isLegendary(Item item) {
+        return item.name.equals(LEGENDARY);
     }
 
     private boolean isAgedBrie(Item item) {
